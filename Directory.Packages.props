@@ -64,7 +64,7 @@
     <PackageVersion Include="Quartz" Version="4.1.1" />
     <PackageVersion Include="Quartz.AspNetCore" Version="4.1.1" />
     <PackageVersion Include="AppAny.Quartz.EntityFrameworkCore.Migrations.SQLite" Version="0.6.1" />
-    <PackageVersion Include="CronExpressionDescriptor" Version="2.51.0" />
+    <PackageVersion Include="CronExpressionDescriptor" Version="3.19.0" />
     <!-- Other packages - 修复版本兼容性问题 -->
     <PackageVersion Include="Ray.Infrastructure" Version="0.1.2" />
     <PackageVersion Include="Refit" Version="15.2.0" />
